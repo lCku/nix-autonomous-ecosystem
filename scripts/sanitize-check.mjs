@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Zero-dependency pre-push sanitization auditor for portfolio-nix-showcase.
+ * Zero-dependency pre-push sanitization auditor for nix-autonomous-ecosystem.
  * Recursively scans all text files (skipping .git/ and raster image binaries)
  * and exits with code 1 if any secret, private IP, Tailscale hostname,
  * local path, OS username, or Discord snowflake ID is detected.

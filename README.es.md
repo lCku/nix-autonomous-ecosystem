@@ -7,7 +7,7 @@
 [![Seguridad](https://img.shields.io/badge/Seguridad-Anti--SSRF%20%2B%20wrapUntrusted-critical)](docs/ARCHITECTURE.md#1-policy-gate--security-model)
 [![Frontend](https://img.shields.io/badge/Frontend-Zero--innerHTML%20DOM-blueviolet)](docs/ARCHITECTURE.md#5-interactive-brain--telegram-control-center)
 
-> **[Read in English (README.md)](README.md)** · **[Arquitectura Técnica Detallada (docs/ARCHITECTURE.md)](docs/ARCHITECTURE.md)** · **[Guía de Capturas y Sanitización (docs/SCREENSHOT-GUIDE.md)](docs/SCREENSHOT-GUIDE.md)**
+> **[Read in English (README.md)](README.md)** · **[Arquitectura Técnica Detallada (docs/ARCHITECTURE.md)](docs/ARCHITECTURE.md)**
 
 Un ecosistema completo de agente autónomo, centro de control interactivo en Telegram y servicio complementario de operaciones freelance, probado en producción 24/7 sobre una laptop de 2009 **sin instrucciones AVX/SSE4.1** y con **1.9 GiB de RAM total**. Construido en Node.js moderno, cero binarios nativos `.node` en el motor autónomo, fronteras estrictas de seguridad, simulación financiera determinista y observabilidad en vivo vía Server-Sent Events (SSE).
 
@@ -134,13 +134,11 @@ Vistas reales sanitizadas del panel de observabilidad en vivo (**"La Casa de Nix
 | **Motor Determinista Paper (`market-edge.md`)**<br/>Libro virtual de $100, reglas TP/SL, comisiones y simulación reproducible | ![Lector modal de market-edge.md](assets/modal-market-edge.png) |
 | **Resumen Ejecutivo (`daily-digest.md`)**<br/>Síntesis diaria de fuentes RSS/JSON con renderizado DOM seguro | ![Lector modal de daily-digest.md](assets/modal-daily-digest.png) |
 
-> Consulta [docs/SCREENSHOT-GUIDE.md](docs/SCREENSHOT-GUIDE.md) para la guía exacta de capturas y la lista de verificación anti-fugas.
-
 ---
 
 ## Seguridad y Auditoría Pre-Push
 
-Antes de publicar cambios en este repositorio, ejecuta el auditor estático sin dependencias:
+Este repositorio incluye un auditor estático sin dependencias para garantizar 0 fugas de secretos o datos de entorno:
 
 ```bash
 node scripts/sanitize-check.mjs
@@ -157,7 +155,6 @@ SANITIZE CHECK PASS (0 findings, N files scanned)
 ## Documentación Adicional
 
 - **[Arquitectura Técnica (docs/ARCHITECTURE.md)](docs/ARCHITECTURE.md):** Desglose detallado en inglés de los subsistemas principales (Policy Gate, Deep-Work & TaskBus, Career Radar, Motor Determinista Paper, Cerebro Interactivo y Telegram, Motor IMAP Seguro, Buzón de Ideas y `freelance-hq`).
-- **[Guía de Capturas (docs/SCREENSHOT-GUIDE.md)](docs/SCREENSHOT-GUIDE.md):** Checklist de imágenes y control anti-fugas previo a subir archivos.
 
 ---
 

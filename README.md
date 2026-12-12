@@ -7,7 +7,7 @@
 [![Security](https://img.shields.io/badge/Security-Anti--SSRF%20%2B%20wrapUntrusted-critical)](docs/ARCHITECTURE.md#1-policy-gate--security-model)
 [![Frontend](https://img.shields.io/badge/Frontend-Zero--innerHTML%20DOM-blueviolet)](docs/ARCHITECTURE.md#5-interactive-brain--telegram-control-center)
 
-> **[Leer en Español (README.es.md)](README.es.md)** · **[Technical Architecture Deep-Dive (docs/ARCHITECTURE.md)](docs/ARCHITECTURE.md)** · **[Screenshot & Sanitization Guide (docs/SCREENSHOT-GUIDE.md)](docs/SCREENSHOT-GUIDE.md)**
+> **[Leer en Español (README.es.md)](README.es.md)** · **[Technical Architecture Deep-Dive (docs/ARCHITECTURE.md)](docs/ARCHITECTURE.md)**
 
 An end-to-end, production-tested autonomous agent, interactive Telegram control center, and freelance operations companion engineered to run 24/7 on a constrained 2009 laptop with **no AVX/SSE4.1 instructions** and **1.9 GiB total RAM**. Built with modern Node.js, zero native `.node` addons in the autonomous harness, strict security boundaries, deterministic financial simulation, and real-time Server-Sent Events (SSE) observability.
 
@@ -134,13 +134,11 @@ Sanitized snapshots from the live observability dashboard (**"La Casa de Nix"**)
 | **Deterministic Paper Engine (`market-edge.md`)**<br/>Virtual $100 ledger, TP/SL rules, fees & reproducible simulation output | ![Market Edge Modal Reader](assets/modal-market-edge.png) |
 | **Executive Summary (`daily-digest.md`)**<br/>Compiled daily digest from RSS/JSON sources with safe DOM rendering | ![Daily Digest Modal Reader](assets/modal-daily-digest.png) |
 
-> See [docs/SCREENSHOT-GUIDE.md](docs/SCREENSHOT-GUIDE.md) for capture specifications and the anti-leak checklist.
-
 ---
 
 ## Security & Pre-Push Verification
 
-Before publishing any documentation or showcase update, run the zero-dependency static leak auditor included in this repository:
+This repository includes a zero-dependency static leak auditor used to verify 0 secrets or private environment leaks:
 
 ```bash
 node scripts/sanitize-check.mjs
@@ -157,7 +155,6 @@ SANITIZE CHECK PASS (0 findings, N files scanned)
 ## Deep-Dive Documentation
 
 - **[Architecture Deep-Dive (docs/ARCHITECTURE.md)](docs/ARCHITECTURE.md):** Detailed breakdown of all subsystems (Policy Gate, Deep-Work & TaskBus, Career Radar, Deterministic Paper Engine, Interactive Brain & Telegram Control Center, Safe IMAP Engine, Idea Inbox, and Companion `freelance-hq`).
-- **[Screenshot & Sanitization Guide (docs/SCREENSHOT-GUIDE.md)](docs/SCREENSHOT-GUIDE.md):** Capture checklist and privacy audit rules for visual assets.
 
 ---
 
